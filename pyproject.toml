@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "axiom-ledger"
+version = "0.1.0"
+description = "Local-first contradiction ledger for typed claims. Agrees, disagrees, or not comparable. Never true or false."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+axiom-ledger = "axiom_ledger.cli:main"
+
+[tool.setuptools]
+packages = ["axiom_ledger"]
