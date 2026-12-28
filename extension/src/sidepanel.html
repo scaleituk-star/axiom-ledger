@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Axiom Ledger</title>
+<style>
+body{font:14px system-ui,sans-serif;margin:16px;color:#111}
+button{margin:4px 4px 4px 0;padding:6px 10px}
+textarea{width:100%;box-sizing:border-box}
+li{margin:8px 0;word-break:break-word}
+.disagrees{border-left:3px solid #b45309;padding-left:8px}
+small{color:#555}
+</style></head>
+<body>
+<h1>Axiom Ledger</h1>
+<p>Catch pages that disagree on numbers. Everything stays on this device.
+No network, no account. It never says a claim is right or wrong, only
+whether two captures agree, disagree, or cannot be compared.</p>
+
+<label>Dictionary (JSON: entity, then attribute, then keywords)
+<textarea id="dictionary" rows="5">{"Acme Ltd": {"price": ["price", "costs"], "launch date": ["launch"], "headcount": ["employees"]}}</textarea></label>
+
+<div>
+<button id="capture">Capture this page</button>
+<button id="export">Export ledger</button>
+<button id="wipe">Delete all</button>
+</div>
+<p id="status" role="status"></p>
+<h2>Disagreements</h2>
+<ul id="disagreements"></ul>
+<h2>Captured claims</h2>
+<ul id="claims"></ul>
+<script type="module" src="sidepanel.js"></script>
+</body></html>
